@@ -1,4 +1,4 @@
-cmake_minimum_required(VERSION 3.5 FATAL_ERROR)
+cmake_minimum_required(VERSION 3.10 FATAL_ERROR)
 project(QOsc VERSION 1.3)
 set(QOSC_SOURCE_DIR ${CMAKE_CURRENT_SOURCE_DIR})
 
